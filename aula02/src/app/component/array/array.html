@@ -1,1 +1,59 @@
 <p>array works!</p>
+
+<!-- Interpolação  {{ isto é interpolação }}-->
+
+<p>Minha interpolação valor: {{ this.numero }}</p>
+<br />
+<!-- meu array de numeros -->
+<p>meu array de numeros</p>
+
+
+@for (item of this.numeros; track $index) {
+  <!--tudo que esta dentro ele reproduz a mesma quantidade  -->
+  <p>O valor do array de numeros é: {{ item }}  </p>
+}
+<!--  usando uma lista -->
+
+<!--  forma errada sem o for -->
+  <!-- UnOrder List ou Lista não ordenada -->
+<ul>
+    <li>{{this.numeros[0]}}</li>
+    <li>{{this.numeros[1]}}</li>
+    <li>{{this.numeros[2]}}</li>
+    <li>{{this.numeros[3]}}</li>
+    <li>{{this.numeros[4]}}</li>
+    <li>{{this.numeros[5]}}</li>
+    <li>{{this.numeros[6]}}</li>
+    <li>{{this.numeros[7]}}</li>
+    <li>{{this.numeros[8]}}</li>
+    <li>{{this.numeros[9]}}</li>
+</ul>
+<!-- Forma correta de fazer o For com a Ul e Li -->
+ <!-- UnOrder List ou Lista não ordenada -->
+<ul>
+    @for (item of this.numeros; track $index) {
+        <li>{{ item }}</li>
+    }
+
+</ul>
+
+<!-- Order List ou Lista não ordenada -->
+<ol>
+    @for (item of this.numeros; track $index) {
+        <li>Minha lista Ordenada: {{ item }}</li>
+    }
+</ol>
+
+<!-- temos 1 objeto -->
+ <p>nosso objeto id {{ this.lucas.id }}</p>
+ <p>nosso objeto nome:  {{ this.lucas.nome }}</p>
+ <p>nosso objeto endereço: {{ this.lucas.endereco }}</p>
+ <p>nosso objeto curso: {{ this.lucas.curso }} </p>
+ <p>nosso objeto aprovação: {{ this.lucas.aprovacao }}</p>
+ @for (item of this.lucas.ucs; track $index) {
+     <p>nosso objeto uc: {{ item }}</p>
+ }
+
+
+
+<!-- temos o for para objetos -->
