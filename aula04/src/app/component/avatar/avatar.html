@@ -1,7 +1,12 @@
 <div  class="avatar-container">
   <!-- 1º filho -->
-  <img class="localAvatar" src="/img/avatar.png" alt="imagem de avatar" />
+  <!-- Tb é um If moderno Operador de Dualidade-->
+    <!-- <img class="localAvatar" [src]="'/img/avatar.png' ?? this?.localImage" alt="imagem de avatar" /> -->
+   <!-- O PropertyBind [ propertBind ] é quando VAI a informação do .HTML para o .TS em algum lugar -->
+  <!-- Um If moderno chamado de TERNARIO ? :  ''-->
+   <img class="localAvatar" [src]="this.localImage ?  this.localImage : '/img/avatar.png'  " alt="imagem de avatar" />
   <!-- 2º filho -->
+   <!-- interpolação {{ interpolação }} é quando vem informaçoes do .TS para .HTML -->
   <span class="localName">{{ this.nome }}</span>
   <!-- 3º filho -->
    <!-- Evento de click -->

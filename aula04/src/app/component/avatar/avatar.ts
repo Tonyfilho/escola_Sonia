@@ -8,6 +8,9 @@ import { Component } from '@angular/core';
 })
 export class Avatar {
  nome: string = "Tony";
+ localImage: string = ""; /*Varivel do tipo string e não tem nada*/
+ localImageUndefined?: string; 
+ localImageNull!: string; 
 
    signOut() {
      console.log("Deslogou.....");
