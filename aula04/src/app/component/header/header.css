@@ -1,0 +1,61 @@
+.localHeader {
+  width: 100%;
+  min-height: 20vh;
+  background: linear-gradient(135deg, #4963d6, #110124);
+  display: flex; /*Ativa do container Flex*/
+  align-items: center; /**centraliza topo e fundo*/
+  justify-content: space-evenly;
+}
+
+.localNav {
+  display: flex;
+  justify-content: space-between; /**coloca espaço entre as caixa, na esquerda e direita*/
+  align-items: center;
+  width: 95%;
+}
+.localLinks {
+  display: flex;
+}
+/* a {}  exemplo de como podemos setar o css na tag <a>*/
+.localLinks a {
+  margin-right: 15px; /**Coloca espaço p a direita da cx*/
+  color: rgb(217, 232, 245);
+  text-decoration: none;
+}
+/**faz com que quando passar o mouse, dispare uma função ou metodo*/
+.localLinks a:hover {
+  color: rgba(62, 68, 74, 0.153);
+}
+
+/* config para dispositivos portateis */
+@media (max-width: 768px) {
+  .localHeader {
+    padding: 0, 10px;
+  }
+  .localLinks a {
+    margin-right: 10px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .localHeader {
+    padding: 0, 10px; /*Gera um espaço interior na caixa "0" superior/ inferior e "10" é esquerda e direita**/
+    /* max-height: 18vh; */
+}
+
+.localNav {
+    flex-direction: column;
+    gap: 10px;
+    max-height: 18vh;
+  }
+
+  .localLinks {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .localLinks a {
+    margin: 5px 0; /**Espaço externo "5" é espaço superior e inferior e o "o" é espaço de esq e direita*/
+  }
+}

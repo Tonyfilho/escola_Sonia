@@ -1,0 +1,25 @@
+.avatar-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.localAvatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%; /**fazendo a bolinha na cx*/
+  background: rgba(0, 0, 0, 0.096);
+}
+
+.localName {
+  color: aliceblue;
+  font-size: 0.9rem;
+}
+
+/*direto na TAG sem classe não precisa por o PONTO*/
+button {
+  padding: 5px 10px;
+  border: none; /**remove  a borda ou a linha de contorno*/
+  cursor: pointer; /**Mudando o curso do mouse*/
+  border-radius: 5%;
+}
